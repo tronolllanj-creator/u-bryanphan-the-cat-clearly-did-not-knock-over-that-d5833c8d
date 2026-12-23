@@ -122,8 +122,7 @@ def generate():
     assert im.size == (1024, 1024)
     path = os.path.join(out_dir, 'entry.png')
     im.save(path)
-    sys.stdout.write(path + ' ' + str(os.path.getsize(path)) + '
-')
+    print(f'File created at {path} taking up {os.path.getsize(path)} bytes.')
 
 if __name__ == '__main__':
     generate()
